@@ -4,10 +4,10 @@
 ---
 
 ## ⚡ Quick Overview
-- [cite_start]🚀 **Experience**: Built **15+ website projects** using modern frameworks[cite: 3].
-- [cite_start]🎓 **Education**: Computer Science student at **Cakrawala University**[cite: 7, 9].
-- [cite_start]🛠️ **Specialization**: Proficient in **React, Node.js, and Laravel**[cite: 4].
-- [cite_start]🌐 **Infrastructure**: Skilled in **API integration** and **Linux server management**[cite: 5].
+- [cite_start]🚀 **Experience**: Built **15+ website projects** using modern frameworks. [cite: 3]
+- [cite_start]🎓 **Education**: Computer Science student at **Cakrawala University**. [cite: 7, 9]
+- [cite_start]🛠️ **Specialization**: Proficient in **React, Node.js, and Laravel**. [cite: 4]
+- [cite_start]🌐 **Infrastructure**: Skilled in **API integration** and **Linux server management**. [cite: 5]
 
 ---
 
@@ -34,23 +34,25 @@
 ---
 
 ## 📂 Featured Projects
-* [cite_start]**Nukang**: A contractor marketplace platform[cite: 41].
-* [cite_start]**Oryza Lokabasa**: Web-based community platform for arts and culture[cite: 41].
-* [cite_start]**Super-League Indonesia**: Sports management system[cite: 41].
-* [cite_start]**Agrowisata Web System**: Information system for agro-tourism[cite: 41].
+* [cite_start]**Nukang**: A contractor marketplace platform. [cite: 41]
+* [cite_start]**Oryza Lokabasa**: Web-based community platform for arts and culture. [cite: 41]
+* [cite_start]**Super-League Indonesia**: Sports management system. [cite: 41]
+* [cite_start]**Agrowisata Web System**: Information system for agro-tourism. [cite: 41]
 
 ---
 
-## 📊 GitHub Activities
+## 📊 GitHub Activities & Stats
 <p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=denisptra&show_icons=true&theme=tokyonight" alt="Deni's Stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=denisptra&theme=tokyonight" alt="Deni's Streak" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=denisptra&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=denisptra&layout=compact&theme=tokyonight" />
 </p>
+
+> _Statistik di atas mencakup total komit, kontribusi di repositori privat, dan bahasa pemrograman yang paling sering saya gunakan._
 
 ---
 
 ## 🕹️ Take a Break: Snake Game
-*Don't just read code, play with it!* 🐍
+*Klik gambar di bawah untuk bermain Snake di profil GitHub kamu!*
 
 [![Snake Game](https://grid-snake.rregan.dev/api/snake?user=denisptra&theme=tokyonight)](https://github.com/denisptra/denisptra)
 
