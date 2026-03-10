@@ -1,100 +1,96 @@
-```markdown
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,100:8A2BE2&height=120&section=header&text=Deni%20Trio%20Saputra&fontSize=45&fontColor=FFFFFF&fontAlignY=55&desc=Full%20Stack%20Web%20Developer&descAlignY=80&descSize=20" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00b4d8&height=250&section=header&text=Deni%20Trio%20Saputra&fontSize=70&animation=fadeIn&fontAlignY=35" />
 </p>
 
+<div align="center">
+
+# 🚀 Fullstack Web Developer Enthusiast
+### 👨‍💻 Turning Code Into Solution
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=15%2B+Web+Projects+Built;React+%26+Node.js+Specialist;Laravel+Expert;Database+Management;API+Integration+Pro)](https://git.io/typing-svg)
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer;React+%7C+Node.js+%7C+Laravel;System+Architect+%26+UI+Engineer;Building+Modern+Web+Experiences;Always+Learning+New+Technologies" />
+<a href="https://linkedin.com/in/deni-trio-saputra-451075276/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="denisptra" height="30" width="40" /></a>
+<a href="mailto:denitri0609@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="denisptra" height="30" /></a>
 </p>
 
 ---
 
-# ⚡ System Status: Online [cite: 3]
-```txt
-> User      : Deni Trio Saputra [cite: 1]
-> Role      : Full Stack Web Developer [cite: 3, 4]
-> Location  : Jakarta, Indonesia [cite: 2]
-> Education : Computer Science @ Cakrawala University [cite: 7, 9]
-> Experience: 15+ Web Projects Developed [cite: 3]
+### ⚡ Quick Summary
+Junior Web Developer yang berbasis di Jakarta dengan spesialisasi dalam membangun aplikasi web yang **clean**, **functional**, dan **scalable**. Mahir dalam ekosistem JavaScript modern dan PHP Framework. Memiliki passion tinggi dalam memecahkan masalah kompleks melalui baris kode.
 
-```
+</div>
 
-🛠 Core Tech Stack 
+---
 
-🚀 Backend & Systems 
+### 🛠️ My Tech Universe
 
-<p align="left">
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/node.js-6DA55F%3Fstyle%3Dfor-the-badge%26logo%3Dnode.js%26logoColor%3Dwhite" />
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/laravel-%2523FF2D20.svg%3Fstyle%3Dfor-the-badge%26logo%3Dlaravel%26logoColor%3Dwhite" />
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/php-%2523777BB4.svg%3Fstyle%3Dfor-the-badge%26logo%3Dphp%26logoColor%3Dwhite" />
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/postgres-%2523316192.svg%3Fstyle%3Dfor-the-badge%26logo%3Dpostgresql%26logoColor%3Dwhite" />
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/mysql-%2523005C84.svg%3Fstyle%3Dfor-the-badge%26logo%3Dmysql%26logoColor%3Dwhite" />
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌐 Frontend Development</h4>
+      <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,figma" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚙️ Backend & Database</h4>
+      <img src="https://skillicons.dev/icons?i=nodejs,php,laravel,mysql,postgres,postman" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🚀 Tools & OS</h4>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,docker" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎨 Design & Others</h4>
+      <img src="https://skillicons.dev/icons?i=ai,canva" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🏆 Featured Programming Projects
+
+<div align="center">
+
+| Project Name | Stack | Preview |
+| :--- | :---: | :--- |
+| **Super-League Indonesia** | `Laravel` `MySQL` | 🏆 *Competition Management System* |
+| **Nukang Platform** | `React` `Node.js` | 👷 *Service Marketplace* |
+| **English Course Platform** | `PHP` `Bootstrap` | 📚 *Interactive E-Learning* |
+| **Artics Digital Strategy** | `React` `Tailwind` | 📈 *Digital Agency Portfolio* |
+| **Oryza Lokabasa** | `Laravel` `PostgreSQL` | 🌾 *Agricultural System* |
+
+</div>
+
+---
+
+### 📊 My GitHub Performance
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=denisptra&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=denisptra&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-💻 Frontend & UI 
-
-<p align="left">
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/react-%252320232a.svg%3Fstyle%3Dfor-the-badge%26logo%3Dreact%26logoColor%3D%252361DAFB" />
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/javascript-%2523F7DF1E.svg%3Fstyle%3Dfor-the-badge%26logo%3Djavascript%26logoColor%3Dblack" />
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/tailwind-%252338B2AC.svg%3Fstyle%3Dfor-the-badge%26logo%3Dtailwind-css%26logoColor%3Dwhite" />
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/figma-%2523F24E1E.svg%3Fstyle%3Dfor-the-badge%26logo%3Dfigma%26logoColor%3Dwhite" />
+<p align="center">
+  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=denisptra&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-📂 Featured Repositories 
-
-* 
-**Nukang**: A contractor marketplace platform. 
-
-
-* 
-**Oryza Lokabasa**: Web-based community platform for arts and culture. 
-
-
-* 
-**Super-League Indonesia**: Sports management system. 
-
-
-* 
-**Agrowisata Web System**: Information system for agro-tourism. 
-
-
+### 💡 Why Work With Me?
+- **Code Quality:** Fokus pada kode yang mudah dimaintain (Clean Code).
+- **Full-Cycle:** Berpengalaman dari tahap desain UI (Figma) hingga deployment.
+- **Continuous Learner:** Selalu update dengan teknologi terbaru di industri web.
 
 ---
 
-### 📊 GitHub Analytics (Neon Mode)
+### 🤝 Let's Connect!
+- 💬 Tanya saya tentang **React, Laravel, atau API Design**.
+- 📫 Hubungi saya via email di **denitri0609@gmail.com**.
+- 📄 Lihat Portfolio lengkap di [GitHub Repositories](https://github.com/denisptra?tab=repositories).
 
 <p align="center">
-<img src="https://www.google.com/search?q=https://github-readme-stats.vercel.app/api%3Fusername%3Ddenisptra%26show_icons%3Dtrue%26theme%3Dtokyonight%26include_all_commits%3Dtrue%26count_private%3Dtrue" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00b4d8&height=100&section=footer" />
 </p>
-
-### 🌌 3D Contribution Graph
-
-<p align="center">
-<img src="https://www.google.com/search?q=https://github-profile-3d-contrib.vercel.app/api%3Fusername%3Ddenisptra%26theme%3Dtokyonight" />
-</p>
-
-### 🐍 Snake Animation (Cyberpunk Style)
-
-<p align="center">
-<img src="https://www.google.com/search?q=https://grid-snake.rregan.dev/api/snake%3Fuser%3Ddenisptra%26theme%3Dtokyonight" />
-</p>
-
----
-
-🌐 Connect with System 
-
-<p align="left">
-<a href="mailto:denitri0609@gmail.com"><img src="https://www.google.com/search?q=https://img.shields.io/badge/Email-D14836%3Fstyle%3Dfor-the-badge%26logo%3Dgmail%26logoColor%3Dwhite" /></a>
-<a href="https://www.linkedin.com/in/deni-trio-saputra-451075276/"><img src="https://www.google.com/search?q=https://img.shields.io/badge/LinkedIn-0077B5%3Fstyle%3Dfor-the-badge%26logo%3Dlinkedin%26logoColor%3Dwhite" /></a>
-<a href="https://github.com/denisptra"><img src="https://www.google.com/search?q=https://img.shields.io/badge/GitHub-100000%3Fstyle%3Dfor-the-badge%26logo%3Dgithub%26logoColor%3Dwhite" /></a>
-</p>
-
-<p align="center">
-<i>"Writing clean code today for a better scalable tomorrow."</i>
-</p>
-
-```
-
-```
