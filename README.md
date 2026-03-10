@@ -1,47 +1,62 @@
-# 👨‍💻 Deni Trio Saputra | Full-stack Web Developer
-### Membangun aplikasi web yang fungsional dan terukur.
+# Hi ⚡, I'm Deni Trio Saputra  
+### Junior Web Developer & Graphic Designer from Jakarta, Indonesia 🇮🇩
 
 ---
 
-## ⚡ Ringkasan Profil
-* **Pengalaman**: Membangun 15+ proyek website menggunakan framework moder.
-* **Pendidikan**: Mahasiswa Ilmu Komputer di Universitas Cakrawal 9.
-* **Spesialisasi**: Mahir menggunakan React, Node.js, dan Larave.
-* **Infrastruktur**: Berpengalaman dalam integrasi API dan manajemen server Linux dasa.
+## 🚀 About Me
+- 🎓 Computer Science Student at Cakrawala University.  
+- 💻 Junior Web Developer dengan pengalaman membuat **15+ proyek website**.  
+- 🎨 Graphic Designer di PT Altindo Mitra Perkasa.  
+- 🏛️ Head of Media & Information — Student Government Association (SGA).
 
 ---
 
-## 🛠️ Keahlian Teknis
+## 🛠️ Tech Stack & Tools
 
-### **Bahasa & Framework**
-* **JavaScript, PHP, React, Laravel, Node.js**
+### **Web Development**
+<p>
+  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
+  <img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
 
-### **Database & Tools**
-* **PostgreSQL, MySQL, Postman, Linux, Git**
-
----
-
-## 📂 Proyek Pilihan
-* **Nukang**: Marketplace untuk kontrakto.
-* **Oryza Lokabasa**: Platform komunitas seni dan buday.
-* **Super-League Indonesia**: Sistem manajemen olahrag.
-* **Agrowisata Web System**: Sistem informasi agrowisat.
-
----
-
-## 📊 Statistik GitHub
-<p align="left">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=denisptra&show_icons=true&theme=tokyonight&include_all_commits=true" />
+### **Design & Tools**
+<p>
+  <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobe%20illustrator&logoColor=white" />
+  <img src="https://img.shields.io/badge/Affinity%20Designer-1B72BA?style=for-the-badge&logo=affinity-designer&logoColor=white" />
+  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
 ---
 
-## 📫 Hubungi Saya
-* **Email**: denitri0609@gmail.com
-* **LinkedIn**: [Deni Trio Saputra](https://www.linkedin.com/in/deni-trio-saputra-451075276/)
-* **GitHub**: [github.com/denisptra](https://github.com/denisptra)
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=denisptra&show_icons=true&theme=radical" alt="GitHub Stats"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=denisptra&layout=compact&theme=radical" alt="Top Languages"/>
+</p>
 
 ---
+
+## 🕹️ Chill Zone: Play a Game!
+
+Beristirahat sebentar? Mainkan **Snake Game** langsung dari profil ini:
+
+[![Snake Game](https://grid-snake.rregan.dev/api/snake?user=denisptra)](https://github.com/denisptra/denisptra)
+
+---
+
+## 📫 Get in Touch
+
+- ✉️ **Email:** [denitri0609@gmail.com](mailto:denitri0609@gmail.com)  
+- 🔗 **LinkedIn:** [Deni Trio Saputra](https://www.linkedin.com/in/deni-trio-saputra-451075276/)  
+- 🧰 **Portfolio / Repo:** [GitHub — denisptra](https://github.com/denisptra)
+
+---
+
 <p align="center">
-  <i>"Menulis kode yang bersih hari ini untuk masa depan yang lebih baik."</i>
+  <i>"I build websites that work and designs that speak."</i>
 </p>
