@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<h1>Denis Putra</h1>
+<h1>Deni Trio Saputra</h1>
 
 <p><em>Web Developer &nbsp;·&nbsp; Indonesia 🇮🇩</em></p>
 
