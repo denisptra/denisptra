@@ -1,40 +1,51 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Deni Trio Saputra — Profile Header" src="./assets/hero-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Deni Trio Saputra — Pixel Studio with Mochi & Boba" src="./assets/banner-dark.svg" width="100%" />
 </picture>
+
+<br/>
+
+**Full-Stack Developer** based in **Indonesia** — Crafting scalable, user-focused web apps with clean code & thoughtful UI.
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/playground-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/playground-light.svg" />
-  <img alt="Mochi and Boba Contribution Playground" src="./assets/playground-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,html,laravel,vue,flutter,cpp,docker,php,react,nextjs,nodejs,postgres&theme=dark&perline=14" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,python,html,laravel,vue,flutter,cpp,docker,php,react,nextjs,nodejs,postgres&theme=light&perline=14" />
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,js,python,html,laravel,vue,flutter,cpp,docker,php,react,nextjs,nodejs,postgres&theme=dark&perline=14" />
 </picture>
 
-<br/>
+</div>
+
+---
+
+### 🏆 Achievements & Milestones
+
+<div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-  <img alt="Deni Trio Saputra — GitHub Telemetry and Language Breakdown" src="./assets/stats-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/trophies-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/trophies-light.svg" />
+  <img alt="Deni Trio Saputra — Dynamic Achievements" src="./assets/trophies-dark.svg" width="100%" />
 </picture>
 
+</div>
+
+---
+
+### 🚀 Recently Active Builds
+
+| | |
+| :--- | :--- |
+| **[<kbd>deni-portfolio</kbd>](https://github.com/denisptra/deni-portfolio)**<br/><sub>`TypeScript` · updated 17m ago</sub><br/>TypeScript project · updated 17m ago | **[<kbd>infoscreening</kbd>](https://github.com/denisptra/infoscreening)**<br/><sub>`Blade` · updated 14d ago</sub><br/>Blade project · updated 14d ago |
+| **[<kbd>dashboard</kbd>](https://github.com/denisptra/dashboard)**<br/><sub>`HTML` · updated 18d ago</sub><br/>HTML project · updated 18d ago | **[<kbd>agrowisata-darangdan</kbd>](https://github.com/denisptra/agrowisata-darangdan)**<br/><sub>`TypeScript` · updated 2mo ago</sub><br/>Membuat website menggunakan AI bolt.new framework react6tvdf |
+
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/achievements-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/achievements-light.svg" />
-  <img alt="Deni Trio Saputra — Achievements and Recently Active Repositories" src="./assets/achievements-dark.svg" width="100%" />
-</picture>
-
-<br/>
-
-**Explore Repositories:** <code><a href="https://github.com/denisptra/deni-portfolio">deni-portfolio</a></code> <sub>(TypeScript · 11m ago)</sub> &nbsp;·&nbsp; <code><a href="https://github.com/denisptra/infoscreening">infoscreening</a></code> <sub>(Blade · 14d ago)</sub> &nbsp;·&nbsp; <code><a href="https://github.com/denisptra/dashboard">dashboard</a></code> <sub>(HTML · 18d ago)</sub> &nbsp;·&nbsp; <code><a href="https://github.com/denisptra/agrowisata-darangdan">agrowisata-darangdan</a></code> <sub>(TypeScript · 2mo ago)</sub>
-
-<br/>
+<div align="center">
 
 <a href="https://github.com/denisptra"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://linkedin.com/in/denisptra"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -42,6 +53,6 @@
 
 <br/>
 
-<sub>Auto-synced with live repository data via <a href="./.github/workflows/update-profile.yml">GitHub Actions</a> · Last updated 2026-12-01</sub>
+<sub>Synced automatically with live repository data via <a href="./.github/workflows/update-profile.yml">GitHub Actions</a> · 2026-12-01</sub>
 
 </div>

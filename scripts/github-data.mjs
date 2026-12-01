@@ -360,15 +360,19 @@ export async function collectGitHubData(config) {
   const totalStars = ownRepos.reduce((acc, r) => acc + (r.stargazers_count || 0), 0);
   const totalForks = ownRepos.reduce((acc, r) => acc + (r.forks_count || 0), 0);
 
-  // Recent push metrics from public events
+  // Recent push metrics from public events (fallback to repo push dates if events API is rate-limited locally)
   const pushEvents = (restEvents || []).filter((e) => e.type === "PushEvent");
-  const recentPushCommits = pushEvents.reduce(
-    (sum, e) => sum + (e.payload?.size || e.payload?.commits?.length || 1),
-    0
-  );
-  const activePushDays = new Set(
-    pushEvents.map((e) => (e.created_at || "").slice(0, 10)).filter(Boolean)
+  const repoActiveDays = new Set(
+    ownRepos.map((r) => (r.pushed_at || r.updated_at || "").slice(0, 10)).filter(Boolean)
   ).size;
+  const recentPushCommits =
+    pushEvents.length > 0
+      ? pushEvents.reduce((sum, e) => sum + (e.payload?.size || e.payload?.commits?.length || 1), 0)
+      : ownRepos.length;
+  const activePushDays =
+    pushEvents.length > 0
+      ? new Set(pushEvents.map((e) => (e.created_at || "").slice(0, 10)).filter(Boolean)).size
+      : repoActiveDays;
 
   const latestPush = pushEvents[0];
   const eventRepoShort = latestPush?.repo?.name?.includes("/")

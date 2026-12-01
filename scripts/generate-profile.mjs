@@ -2,25 +2,82 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { collectGitHubData } from "./github-data.mjs";
-import {
-  renderHeroSvg,
-  renderPlaygroundSvg,
-  renderStatsSvg,
-  renderAchievementsSvg,
-} from "./svg-templates.mjs";
+import { renderBannerSvg, renderTrophiesSvg } from "./svg-templates.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 
-function buildPicture(name, alt) {
+const SKILLICON_MAP = {
+  TypeScript: "ts",
+  JavaScript: "js",
+  Python: "python",
+  Blade: "laravel",
+  PHP: "php",
+  Vue: "vue",
+  Dart: "flutter",
+  HTML: "html",
+  CSS: "css",
+  "C++": "cpp",
+  Dockerfile: "docker",
+  React: "react",
+  "Next.js": "nextjs",
+  "Node.js": "nodejs",
+  PostgreSQL: "postgres",
+  MySQL: "mysql",
+  "Tailwind CSS": "tailwind",
+  Tailwind: "tailwind",
+  Git: "git",
+  Figma: "figma",
+};
+
+function buildPicture(darkSrc, lightSrc, alt) {
   return `<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/${name}-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/${name}-light.svg" />
-  <img alt="${alt}" src="./assets/${name}-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="${darkSrc}" />
+  <source media="(prefers-color-scheme: light)" srcset="${lightSrc}" />
+  <img alt="${alt}" src="${darkSrc}" width="100%" />
 </picture>`;
 }
 
-function buildReadme(data, config) {
+function buildSkillIcons(data, config) {
+  const ordered = [];
+  const seen = new Set();
+  const pushKey = (name) => {
+    const id = SKILLICON_MAP[name];
+    if (id && !seen.has(id)) {
+      seen.add(id);
+      ordered.push(id);
+    }
+  };
+
+  for (const lang of data.languages) pushKey(lang.name);
+  for (const tech of config.techStack || []) pushKey(tech);
+  pushKey("Git");
+  pushKey("Figma");
+
+  const ids = ordered.slice(0, 14).join(",");
+  const darkUrl = `https://skillicons.dev/icons?i=${ids}&theme=dark&perline=14`;
+  const lightUrl = `https://skillicons.dev/icons?i=${ids}&theme=light&perline=14`;
+
+  return `<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="${darkUrl}" />
+  <source media="(prefers-color-scheme: light)" srcset="${lightUrl}" />
+  <img alt="Tech Stack" src="${darkUrl}" />
+</picture>`;
+}
+
+function buildProjectRows(repos) {
+  const cells = repos.slice(0, 4).map((r) => {
+    const desc = r.description.replace(/\|/g, "\\|");
+    return `**[<kbd>${r.name}</kbd>](${r.url})**<br/><sub>\`${r.language}\` · updated ${r.updatedRelative}</sub><br/>${desc}`;
+  });
+  while (cells.length < 4) cells.push("");
+  return `| | |
+| :--- | :--- |
+| ${cells[0]} | ${cells[1]} |
+| ${cells[2]} | ${cells[3]} |`;
+}
+
+function buildReadme(data, config, hasPacman) {
   const links = [];
   if (config.links?.github) {
     links.push(
@@ -43,43 +100,81 @@ function buildReadme(data, config) {
     );
   }
 
-  const repoLinks = data.featuredRepos
-    .map(
-      (r) =>
-        `<code><a href="${r.url}">${r.name}</a></code> <sub>(${r.language} · ${r.updatedRelative})</sub>`
-    )
-    .join(" &nbsp;·&nbsp; ");
+  const arcadeSection = hasPacman
+    ? `
+### 🕹️ Contribution Arcade
+
+<div align="center">
+
+${buildPicture(
+  "./assets/pacman-contribution-graph-dark.svg",
+  "./assets/pacman-contribution-graph.svg",
+  "Pac-Man eating contribution graph"
+)}
+
+</div>
+`
+    : "";
 
   return `<div align="center">
 
-${buildPicture("hero", `${data.displayName} — Profile Header`)}
+${buildPicture(
+  "./assets/banner-dark.svg",
+  "./assets/banner-light.svg",
+  `${data.displayName} — Pixel Studio with ${config.companions?.catName || "Mochi"} & ${config.companions?.pandaName || "Boba"}`
+)}
 
 <br/>
 
-${buildPicture("playground", `${config.companions?.catName || "Mochi"} and ${config.companions?.pandaName || "Boba"} Contribution Playground`)}
+**${data.role}** based in **${data.location}** — ${data.bio}
 
 <br/>
 
-${buildPicture("stats", `${data.displayName} — GitHub Telemetry and Language Breakdown`)}
+${buildSkillIcons(data, config)}
+
+</div>
+
+---
+${arcadeSection}
+### 🏆 Achievements & Milestones
+
+<div align="center">
+
+${buildPicture(
+  "./assets/trophies-dark.svg",
+  "./assets/trophies-light.svg",
+  `${data.displayName} — Dynamic Achievements`
+)}
+
+</div>
+
+---
+
+### 🚀 Recently Active Builds
+
+${buildProjectRows(data.featuredRepos)}
 
 <br/>
 
-${buildPicture("achievements", `${data.displayName} — Achievements and Recently Active Repositories`)}
-
-<br/>
-
-**Explore Repositories:** ${repoLinks}
-
-<br/>
+<div align="center">
 
 ${links.join("\n")}
 
 <br/>
 
-<sub>Auto-synced with live repository data via <a href="./.github/workflows/update-profile.yml">GitHub Actions</a> · Last updated ${data.generatedAt}</sub>
+<sub>Synced automatically with live repository data via <a href="./.github/workflows/update-profile.yml">GitHub Actions</a> · ${data.generatedAt}</sub>
 
 </div>
 `;
+}
+
+async function fileExists(p) {
+  try {
+    await fs.access(p);
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 async function main() {
@@ -92,27 +187,35 @@ async function main() {
   const assetsDir = path.join(ROOT, "assets");
   await fs.mkdir(assetsDir, { recursive: true });
 
+  // Remove legacy bento SVGs if present
+  const legacyFiles = [
+    "hero-light.svg",
+    "hero-dark.svg",
+    "playground-light.svg",
+    "playground-dark.svg",
+    "stats-light.svg",
+    "stats-dark.svg",
+    "achievements-light.svg",
+    "achievements-dark.svg",
+  ];
+  await Promise.all(legacyFiles.map((f) => fs.rm(path.join(assetsDir, f), { force: true })));
+
   const outputs = [
-    ["hero-light.svg", renderHeroSvg(data, config, "light")],
-    ["hero-dark.svg", renderHeroSvg(data, config, "dark")],
-    ["playground-light.svg", renderPlaygroundSvg(data, config, "light")],
-    ["playground-dark.svg", renderPlaygroundSvg(data, config, "dark")],
-    ["stats-light.svg", renderStatsSvg(data, config, "light")],
-    ["stats-dark.svg", renderStatsSvg(data, config, "dark")],
-    ["achievements-light.svg", renderAchievementsSvg(data, config, "light")],
-    ["achievements-dark.svg", renderAchievementsSvg(data, config, "dark")],
+    ["banner-light.svg", renderBannerSvg(data, config, "light")],
+    ["banner-dark.svg", renderBannerSvg(data, config, "dark")],
+    ["trophies-light.svg", renderTrophiesSvg(data, config, "light")],
+    ["trophies-dark.svg", renderTrophiesSvg(data, config, "dark")],
   ];
 
   await Promise.all(
     outputs.map(([file, content]) => fs.writeFile(path.join(assetsDir, file), content, "utf8"))
   );
 
-  const readmeContent = buildReadme(data, config);
+  const hasPacman = await fileExists(path.join(assetsDir, "pacman-contribution-graph-dark.svg"));
+  const readmeContent = buildReadme(data, config, hasPacman);
   await fs.writeFile(path.join(ROOT, "README.md"), readmeContent, "utf8");
 
-  console.log(`Generated ${outputs.length} adaptive SVGs and updated README.md.`);
-  console.log(`Top languages: ${data.languages.slice(0, 5).map((l) => `${l.name} (${l.percent}%)`).join(", ")}`);
-  console.log(`Featured repos: ${data.featuredRepos.map((r) => r.name).join(", ")}`);
+  console.log(`Generated ${outputs.length} pixel SVGs and updated README.md (pacman=${hasPacman}).`);
 }
 
 main().catch((err) => {
