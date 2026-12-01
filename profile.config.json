@@ -1,0 +1,37 @@
+{
+  "username": "denisptra",
+  "displayName": "Deni Trio Saputra",
+  "role": "Full-Stack Developer",
+  "location": "Indonesia",
+  "bio": "Crafting scalable, user-focused web apps with clean code & thoughtful UI.",
+  "currently": "Building modern full-stack apps & tinkering with TypeScript",
+  "accentColor": {
+    "light": "#E06324",
+    "dark": "#FF8C42"
+  },
+  "companions": {
+    "catName": "Mochi",
+    "pandaName": "Boba"
+  },
+  "links": {
+    "github": "https://github.com/denisptra",
+    "linkedin": "https://linkedin.com/in/denisptra",
+    "email": "denitri0609@gmail.com",
+    "website": ""
+  },
+  "techStack": [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Vue",
+    "Node.js",
+    "Laravel",
+    "Python",
+    "PostgreSQL",
+    "Tailwind CSS",
+    "Docker"
+  ],
+  "pinnedRepos": [],
+  "maxRecentRepos": 4,
+  "excludeRepos": ["denisptra"]
+}
