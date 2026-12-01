@@ -13,14 +13,26 @@
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,html,laravel,vue,flutter,cpp,docker,php,react,nextjs,nodejs,postgres&theme=dark&perline=14" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,python,html,laravel,vue,flutter,cpp,docker,php,react,nextjs,nodejs,postgres&theme=light&perline=14" />
-  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,js,python,html,laravel,vue,flutter,cpp,docker,php,react,nextjs,nodejs,postgres&theme=dark&perline=14" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,html,laravel,php,ts,vue,css,python,cpp,flutter,docker,react,nextjs,nodejs&theme=dark&perline=14" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,html,laravel,php,ts,vue,css,python,cpp,flutter,docker,react,nextjs,nodejs&theme=light&perline=14" />
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=js,html,laravel,php,ts,vue,css,python,cpp,flutter,docker,react,nextjs,nodejs&theme=dark&perline=14" />
 </picture>
 
 </div>
 
 ---
+
+### 🕹️ Contribution Arcade
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man eating contribution graph" src="./assets/pacman-contribution-graph-dark.svg" width="100%" />
+</picture>
+
+</div>
 
 ### 🏆 Achievements & Milestones
 
@@ -40,7 +52,7 @@
 
 | | |
 | :--- | :--- |
-| **[<kbd>deni-portfolio</kbd>](https://github.com/denisptra/deni-portfolio)**<br/><sub>`TypeScript` · updated 17m ago</sub><br/>TypeScript project · updated 17m ago | **[<kbd>infoscreening</kbd>](https://github.com/denisptra/infoscreening)**<br/><sub>`Blade` · updated 14d ago</sub><br/>Blade project · updated 14d ago |
+| **[<kbd>deni-portfolio</kbd>](https://github.com/denisptra/deni-portfolio)**<br/><sub>`TypeScript` · updated 19m ago</sub><br/>TypeScript project · updated 19m ago | **[<kbd>infoscreening</kbd>](https://github.com/denisptra/infoscreening)**<br/><sub>`Blade` · updated 14d ago</sub><br/>Blade project · updated 14d ago |
 | **[<kbd>dashboard</kbd>](https://github.com/denisptra/dashboard)**<br/><sub>`HTML` · updated 18d ago</sub><br/>HTML project · updated 18d ago | **[<kbd>agrowisata-darangdan</kbd>](https://github.com/denisptra/agrowisata-darangdan)**<br/><sub>`TypeScript` · updated 2mo ago</sub><br/>Membuat website menggunakan AI bolt.new framework react6tvdf |
 
 <br/>
