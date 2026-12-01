@@ -32,7 +32,7 @@
 
 <br/>
 
-**Explore Repositories:** <code><a href="https://github.com/denisptra/deni-portfolio">deni-portfolio</a></code> <sub>(TypeScript · 9m ago)</sub> &nbsp;·&nbsp; <code><a href="https://github.com/denisptra/infoscreening">infoscreening</a></code> <sub>(Blade · 14d ago)</sub> &nbsp;·&nbsp; <code><a href="https://github.com/denisptra/dashboard">dashboard</a></code> <sub>(HTML · 18d ago)</sub> &nbsp;·&nbsp; <code><a href="https://github.com/denisptra/agrowisata-darangdan">agrowisata-darangdan</a></code> <sub>(TypeScript · 2mo ago)</sub>
+**Explore Repositories:** <code><a href="https://github.com/denisptra/deni-portfolio">deni-portfolio</a></code> <sub>(TypeScript · 11m ago)</sub> &nbsp;·&nbsp; <code><a href="https://github.com/denisptra/infoscreening">infoscreening</a></code> <sub>(Blade · 14d ago)</sub> &nbsp;·&nbsp; <code><a href="https://github.com/denisptra/dashboard">dashboard</a></code> <sub>(HTML · 18d ago)</sub> &nbsp;·&nbsp; <code><a href="https://github.com/denisptra/agrowisata-darangdan">agrowisata-darangdan</a></code> <sub>(TypeScript · 2mo ago)</sub>
 
 <br/>
 
