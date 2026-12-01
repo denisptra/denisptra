@@ -13,9 +13,9 @@
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,html,laravel,php,ts,css,vue,python,flutter,cpp,react,nextjs,nodejs,postgres&theme=dark&perline=14" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,html,laravel,php,ts,css,vue,python,flutter,cpp,react,nextjs,nodejs,postgres&theme=light&perline=14" />
-  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=js,html,laravel,php,ts,css,vue,python,flutter,cpp,react,nextjs,nodejs,postgres&theme=dark&perline=14" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,html,laravel,php,ts,vue,css,python,cpp,flutter,docker,react,nextjs,nodejs&theme=dark&perline=14" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,html,laravel,php,ts,vue,css,python,cpp,flutter,docker,react,nextjs,nodejs&theme=light&perline=14" />
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=js,html,laravel,php,ts,vue,css,python,cpp,flutter,docker,react,nextjs,nodejs&theme=dark&perline=14" />
 </picture>
 
 <br/>
