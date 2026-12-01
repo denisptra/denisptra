@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { collectGitHubData } from "./github-data.mjs";
-import { renderBannerSvg, renderTrophiesSvg } from "./svg-templates.mjs";
+import { renderBannerSvg } from "./svg-templates.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -65,18 +65,6 @@ function buildSkillIcons(data, config) {
 </picture>`;
 }
 
-function buildProjectRows(repos) {
-  const cells = repos.slice(0, 4).map((r) => {
-    const desc = r.description.replace(/\|/g, "\\|");
-    return `**[<kbd>${r.name}</kbd>](${r.url})**<br/><sub>\`${r.language}\` · updated ${r.updatedRelative}</sub><br/>${desc}`;
-  });
-  while (cells.length < 4) cells.push("");
-  return `| | |
-| :--- | :--- |
-| ${cells[0]} | ${cells[1]} |
-| ${cells[2]} | ${cells[3]} |`;
-}
-
 function buildReadme(data, config, hasPacman) {
   const links = [];
   if (config.links?.github) {
@@ -100,19 +88,15 @@ function buildReadme(data, config, hasPacman) {
     );
   }
 
-  const arcadeSection = hasPacman
+  const arcadeBlock = hasPacman
     ? `
-### 🕹️ Contribution Arcade
-
-<div align="center">
+<br/>
 
 ${buildPicture(
   "./assets/pacman-contribution-graph-dark.svg",
   "./assets/pacman-contribution-graph.svg",
   "Pac-Man eating contribution graph"
 )}
-
-</div>
 `
     : "";
 
@@ -126,43 +110,19 @@ ${buildPicture(
 
 <br/>
 
-**${data.role}** based in **${data.location}** — ${data.bio}
+**${data.role}** · **${data.location}** — ${data.bio}
 
 <br/>
 
 ${buildSkillIcons(data, config)}
-
-</div>
-
----
-${arcadeSection}
-### 🏆 Achievements & Milestones
-
-<div align="center">
-
-${buildPicture(
-  "./assets/trophies-dark.svg",
-  "./assets/trophies-light.svg",
-  `${data.displayName} — Dynamic Achievements`
-)}
-
-</div>
-
----
-
-### 🚀 Recently Active Builds
-
-${buildProjectRows(data.featuredRepos)}
-
+${arcadeBlock}
 <br/>
-
-<div align="center">
 
 ${links.join("\n")}
 
 <br/>
 
-<sub>Synced automatically with live repository data via <a href="./.github/workflows/update-profile.yml">GitHub Actions</a> · ${data.generatedAt}</sub>
+<sub>Auto-updated via <a href="./.github/workflows/update-profile.yml">GitHub Actions</a> · ${data.generatedAt}</sub>
 
 </div>
 `;
@@ -187,24 +147,15 @@ async function main() {
   const assetsDir = path.join(ROOT, "assets");
   await fs.mkdir(assetsDir, { recursive: true });
 
-  // Remove legacy bento SVGs if present
-  const legacyFiles = [
-    "hero-light.svg",
-    "hero-dark.svg",
-    "playground-light.svg",
-    "playground-dark.svg",
-    "stats-light.svg",
-    "stats-dark.svg",
-    "achievements-light.svg",
-    "achievements-dark.svg",
-  ];
-  await Promise.all(legacyFiles.map((f) => fs.rm(path.join(assetsDir, f), { force: true })));
+  // Clean up unused trophy SVGs if present
+  await Promise.all([
+    fs.rm(path.join(assetsDir, "trophies-light.svg"), { force: true }),
+    fs.rm(path.join(assetsDir, "trophies-dark.svg"), { force: true }),
+  ]);
 
   const outputs = [
     ["banner-light.svg", renderBannerSvg(data, config, "light")],
     ["banner-dark.svg", renderBannerSvg(data, config, "dark")],
-    ["trophies-light.svg", renderTrophiesSvg(data, config, "light")],
-    ["trophies-dark.svg", renderTrophiesSvg(data, config, "dark")],
   ];
 
   await Promise.all(
@@ -215,7 +166,7 @@ async function main() {
   const readmeContent = buildReadme(data, config, hasPacman);
   await fs.writeFile(path.join(ROOT, "README.md"), readmeContent, "utf8");
 
-  console.log(`Generated ${outputs.length} pixel SVGs and updated README.md (pacman=${hasPacman}).`);
+  console.log(`Generated ${outputs.length} banner SVGs and updated clean README.md (pacman=${hasPacman}).`);
 }
 
 main().catch((err) => {
