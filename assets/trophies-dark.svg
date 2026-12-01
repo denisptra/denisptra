@@ -22,7 +22,7 @@
           <text x="63" y="67.5" text-anchor="middle" font-family="'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace" font-size="9" font-weight="700" fill="#FBBF24">GOLD</text>
 
           <!-- Achievement Name & Stat -->
-          <text x="63" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F0F6FC">Repo Architect</text>
+          <text x="63" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#F0F6FC">Repo Architect</text>
           <text x="63" y="104" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10" fill="#9CA3AF">22 public repos</text>
 
           <!-- Progress Track -->
@@ -45,7 +45,7 @@
           <text x="63" y="67.5" text-anchor="middle" font-family="'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace" font-size="9" font-weight="700" fill="#3FB950">MYTHIC</text>
 
           <!-- Achievement Name & Stat -->
-          <text x="63" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F0F6FC">Polyglot Stack</text>
+          <text x="63" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#F0F6FC">Polyglot Stack</text>
           <text x="63" y="104" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10" fill="#9CA3AF">20 languages used</text>
 
           <!-- Progress Track -->
@@ -66,13 +66,13 @@
           <text x="63" y="67.5" text-anchor="middle" font-family="'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace" font-size="9" font-weight="700" fill="#CBD5E1">SILVER</text>
 
           <!-- Achievement Name & Stat -->
-          <text x="63" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F0F6FC">Commit Runner</text>
-          <text x="63" y="104" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10" fill="#9CA3AF">207 contribs (1y)</text>
+          <text x="63" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#F0F6FC">Commit Runner</text>
+          <text x="63" y="104" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10" fill="#9CA3AF">208 contribs (1y)</text>
 
           <!-- Progress Track -->
           <rect x="12" y="116" width="102" height="4.5" rx="2.25" fill="#21262D"/>
-          <rect x="12" y="116" width="42" height="4.5" rx="2.25" fill="#CBD5E1"/>
-          <text x="63" y="133" text-anchor="middle" font-family="'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace" font-size="9.5" fill="#9CA3AF">207/500</text>
+          <rect x="12" y="116" width="43" height="4.5" rx="2.25" fill="#CBD5E1"/>
+          <text x="63" y="133" text-anchor="middle" font-family="'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace" font-size="9.5" fill="#9CA3AF">208/500</text>
         </g>
         <g transform="translate(423, 56)">
           <rect width="126" height="142" rx="10" fill="#1C2128" stroke="rgba(255,157,92,0.45)" stroke-width="1.1"/>
@@ -87,7 +87,7 @@
           <text x="63" y="67.5" text-anchor="middle" font-family="'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace" font-size="9" font-weight="700" fill="#FF9D5C">BRONZE</text>
 
           <!-- Achievement Name & Stat -->
-          <text x="63" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F0F6FC">Consistency</text>
+          <text x="63" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#F0F6FC">Consistency</text>
           <text x="63" y="104" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10" fill="#9CA3AF">6d best streak</text>
 
           <!-- Progress Track -->
@@ -108,7 +108,7 @@
           <text x="63" y="67.5" text-anchor="middle" font-family="'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace" font-size="9" font-weight="700" fill="#CBD5E1">SILVER</text>
 
           <!-- Achievement Name & Stat -->
-          <text x="63" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F0F6FC">GitHub Veteran</text>
+          <text x="63" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#F0F6FC">GitHub Veteran</text>
           <text x="63" y="104" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10" fill="#9CA3AF">2y building</text>
 
           <!-- Progress Track -->
@@ -129,7 +129,7 @@
           <text x="63" y="67.5" text-anchor="middle" font-family="'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace" font-size="9" font-weight="700" fill="#CBD5E1">SILVER</text>
 
           <!-- Achievement Name & Stat -->
-          <text x="63" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F0F6FC">Daylight Shipp…</text>
+          <text x="63" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#F0F6FC">Daylight Shipper</text>
           <text x="63" y="104" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10" fill="#9CA3AF">12:00 - 18:00 WIB</text>
 
           <!-- Progress Track -->
@@ -140,6 +140,6 @@
 
   <!-- Compact Summary Strip -->
   <text x="20" y="224" font-family="'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace" font-size="10.5" fill="#9CA3AF">
-    <tspan fill="#FF8C42">★</tspan> 22 repos · 207 contribs (1y) · JavaScript 40% · HTML 22% · Blade 11% · PHP 9%
+    <tspan fill="#FF8C42">★</tspan> 22 repos · 208 contribs (1y) · JavaScript 40% · HTML 22% · Blade 11% · PHP 9%
   </text>
 </svg>

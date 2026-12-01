@@ -52,7 +52,7 @@
 
 | | |
 | :--- | :--- |
-| **[<kbd>deni-portfolio</kbd>](https://github.com/denisptra/deni-portfolio)**<br/><sub>`TypeScript` · updated 19m ago</sub><br/>TypeScript project · updated 19m ago | **[<kbd>infoscreening</kbd>](https://github.com/denisptra/infoscreening)**<br/><sub>`Blade` · updated 14d ago</sub><br/>Blade project · updated 14d ago |
+| **[<kbd>deni-portfolio</kbd>](https://github.com/denisptra/deni-portfolio)**<br/><sub>`TypeScript` · updated 21m ago</sub><br/>TypeScript project · updated 21m ago | **[<kbd>infoscreening</kbd>](https://github.com/denisptra/infoscreening)**<br/><sub>`Blade` · updated 14d ago</sub><br/>Blade project · updated 14d ago |
 | **[<kbd>dashboard</kbd>](https://github.com/denisptra/dashboard)**<br/><sub>`HTML` · updated 18d ago</sub><br/>HTML project · updated 18d ago | **[<kbd>agrowisata-darangdan</kbd>](https://github.com/denisptra/agrowisata-darangdan)**<br/><sub>`TypeScript` · updated 2mo ago</sub><br/>Membuat website menggunakan AI bolt.new framework react6tvdf |
 
 <br/>
