@@ -374,12 +374,16 @@ export async function collectGitHubData(config) {
       ? new Set(pushEvents.map((e) => (e.created_at || "").slice(0, 10)).filter(Boolean)).size
       : repoActiveDays;
 
-  const latestPush = pushEvents[0];
+  const candidates = ownRepos.filter((r) => !excludeSet.has(r.name.toLowerCase()));
+  const latestPush = pushEvents.find((e) => {
+    const rName = (e.repo?.name || "").split("/").pop()?.toLowerCase();
+    return rName && !excludeSet.has(rName);
+  });
   const eventRepoShort = latestPush?.repo?.name?.includes("/")
     ? latestPush.repo.name.split("/")[1]
     : latestPush?.repo?.name;
   const eventPushAt = latestPush?.created_at || "";
-  const repoTop = ownRepos[0];
+  const repoTop = candidates[0] || ownRepos[0];
   const repoPushAt = repoTop?.pushed_at || repoTop?.updated_at || "";
 
   const useRepoTop =
@@ -392,7 +396,6 @@ export async function collectGitHubData(config) {
     : eventPushAt || restUser.updated_at;
 
   // Featured / recent repos selection (flexible based on config.pinnedRepos or auto-sorted)
-  const candidates = ownRepos.filter((r) => !excludeSet.has(r.name.toLowerCase()));
   let featuredRepos = [];
   if (Array.isArray(config.pinnedRepos) && config.pinnedRepos.length > 0) {
     const byName = new Map(candidates.map((r) => [r.name.toLowerCase(), r]));

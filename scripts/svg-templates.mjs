@@ -566,7 +566,7 @@ export function renderTrophiesSvg(data, config, mode = "dark") {
           <text x="63" y="67.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="9" font-weight="700" fill="${tier.fg}">${ach.tier}</text>
 
           <!-- Achievement Name & Stat -->
-          <text x="63" y="88" text-anchor="middle" font-family="${FONT_SANS}" font-size="11.5" font-weight="700" fill="${t.ink}">${escapeXml(truncate(ach.title, 15))}</text>
+          <text x="63" y="88" text-anchor="middle" font-family="${FONT_SANS}" font-size="11.2" font-weight="700" fill="${t.ink}">${escapeXml(truncate(ach.title, 18))}</text>
           <text x="63" y="104" text-anchor="middle" font-family="${FONT_SANS}" font-size="10" fill="${t.inkMuted}">${escapeXml(truncate(ach.subtitle, 18))}</text>
 
           <!-- Progress Track -->
