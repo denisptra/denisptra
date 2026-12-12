@@ -46,7 +46,7 @@
       <rect x="10" y="10" width="6" height="6" fill="#1A7F37" shape-rendering="crispEdges">
         <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
       </rect>
-      <text x="24" y="17" font-family="'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace" font-size="11.5" font-weight="600" fill="#1F2328">&gt; hacking on deni-portfolio (10d ago) · 22 repos</text>
+      <text x="24" y="17" font-family="'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace" font-size="11.5" font-weight="600" fill="#1F2328">&gt; hacking on deni-portfolio (11d ago) · 22 repos</text>
     </g>
 
     <!-- ==================== MOCHI THE PIXEL CAT (Left, playing & trotting!) ==================== -->
@@ -142,7 +142,7 @@
     <text x="20" y="252" font-family="'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace" font-size="11" fill="#59636E">
       <tspan fill="#E06324">●</tspan> Mochi &amp; Boba · streak: <tspan fill="#1F2328">6d best</tspan> · rhythm: <tspan fill="#1F2328">Daylight Shipper</tspan>
     </text>
-    <text x="820" y="252" text-anchor="end" font-family="'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace" font-size="11" fill="#59636E">@denisptra · 2026-12-11</text>
+    <text x="820" y="252" text-anchor="end" font-family="'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace" font-size="11" fill="#59636E">@denisptra · 2026-12-12</text>
   </g>
 
   <!-- Crisp Outer Border -->
